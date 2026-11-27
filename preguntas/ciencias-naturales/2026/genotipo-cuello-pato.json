@@ -1,0 +1,12 @@
+{
+	"id": "genotipo-cuello-pato",
+	"contexto": "En una especie de pato se pueden encontrar individuos con cuello corto e individuos con cuello largo. En esta especie hay una mayor cantidad de patos con cuello largo. En un experimento se aparearon una hembra y un macho de cuello largo; de sus hijos 3/4 son de cuello largo y 1/4 son de cuello corto.",
+	"pregunta": "Teniendo en cuenta lo anterior, ¿cuál afirmación es correcta sobre el genotipo de los padres?",
+	"respuestas": [
+		"Ambos padres eran heterocigotos.",
+		"El macho era heterocigoto y la hembra era homocigoto recesivo.",
+		"El macho era heterocigoto y la hembra era homocigoto dominante.",
+		"Ambos padres eran homocigotos dominantes."
+	],
+	"respuesta-correcta": 0
+}

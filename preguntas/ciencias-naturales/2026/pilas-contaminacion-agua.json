@@ -1,0 +1,11 @@
+{
+	"id": "pilas-contaminacion-agua",
+	"pregunta": "Unos estudiantes analizaron el agua de un río y encontraron que contenía altos niveles de cadmio y plomo, que son metales tóxicos. Al estudiar el origen de la contaminación, descubrieron que los metales provenían de filtraciones de la descomposición de pilas en un botadero de basura cercano. Los estudiantes proponen que, a futuro, se deberían separar las pilas del resto de los desechos en contenedores completamente aislados. Con base en la información anterior, ¿se puede afirmar que la propuesta de los estudiantes es apropiada o inapropiada?",
+	"respuestas": [
+		"Inapropiada, porque es mejor desarmar las pilas y luego desecharlas.",
+		"Apropiada, porque se evitaría la presencia de metales pesados en el agua.",
+		"Apropiada, porque luego se podrían reutilizar las pilas desechadas.",
+		"Inapropiada, porque es mejor quemarlas ya que no entrarían en contacto con el agua."
+	],
+	"respuesta-correcta": 1
+}

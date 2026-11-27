@@ -1,0 +1,12 @@
+{
+	"id": "calentar-agua-estufa",
+	"contexto": "Una estudiante calentó en una estufa, durante 1 minuto, un litro de agua que inicialmente estaba a 15 °C. La temperatura final del agua fue 17 °C.",
+	"pregunta": "Si ahora calienta 2 litros de agua que inicialmente están a 15 °C, en la misma estufa durante un minuto, ¿cuál será la temperatura final de los 2 litros de agua?",
+	"respuestas": [
+		"19 °C.",
+		"17 °C.",
+		"16 °C.",
+		"15 °C."
+	],
+	"respuesta-correcta": 2
+}

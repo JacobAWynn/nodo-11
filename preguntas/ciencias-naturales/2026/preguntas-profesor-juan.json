@@ -1,0 +1,11 @@
+{
+	"id": "preguntas-profesor-juan",
+	"pregunta": "El profesor de Juan le entrega tres objetos de igual volumen y forma, pero de diferente material, y le pide que los deje caer desde la altura de sus hombros y observe el tiempo de caída al suelo, de cada uno de ellos. Juan observa que los tres tardan tiempos diferentes para llegar al suelo, a pesar de que los tres están sometidos a la misma aceleración gravitacional. Teniendo en cuenta la información anterior, ¿cuál de las siguientes preguntas se puede contestar a partir de las observaciones que realizó Juan?",
+	"respuestas": [
+		"¿El tiempo de caída de los objetos depende de la altura de lanzamiento?",
+		"¿La fuerza gravitacional es proporcional a la masa de los objetos?",
+		"¿La fuerza neta que actúa sobre cada uno de los objetos es diferente?",
+		"¿La forma de los objetos está relacionada con diferencias en la fuerza de fricción?"
+	],
+	"respuesta-correcta": 2
+}

@@ -1,0 +1,12 @@
+{
+	"id": "detector-sonido",
+	"contexto": "Un investigador sumerge un detector de sonido en agua para grabar los sonidos emitidos por los animales. El detector muestra la longitud de onda, la frecuencia, la velocidad de propagación y la distancia a la que se produce el sonido emitido por los animales. El investigador saca el detector del agua y registra un sonido.",
+	"pregunta": "¿Cuál cambio de las variables mencionadas le permite asegurar al investigador que el sonido se trasmite por el aire y no por el agua?",
+	"respuestas": [
+		"La longitud de onda.",
+		"La frecuencia de la onda.",
+		"La forma de la onda.",
+		"La velocidad de la onda."
+	],
+	"respuesta-correcta": 3
+}

@@ -1,0 +1,11 @@
+{
+	"id": "hielo-seco-densidad",
+	"pregunta": "Un bloque de hielo seco, CO₂ sólido, cambia del estado sólido al gaseoso en condiciones ambientales. Este cambio de estado determina un cambio en la densidad del CO₂. Teniendo en cuenta la información anterior, tras el cambio de estado, ¿por qué disminuye la densidad del CO₂?",
+	"respuestas": [
+		"Porque la masa de CO₂ disminuye.",
+		"Porque la distancia entre partículas y el volumen aumentan.",
+		"Porque la distancia entre partículas disminuye.",
+		"Porque la distancia entre partículas aumenta y su masa disminuye."
+	],
+	"respuesta-correcta": 1
+}

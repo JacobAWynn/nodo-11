@@ -1,0 +1,12 @@
+{
+	"id": "extraccion-minera-oro",
+	"contexto": "En la extracción minera de oro se emplean cianuro de sodio, zinc y ácidos fuertes durante el proceso de purificación. Los ácidos fuertes que pueden emplearse son ácido sulfúrico (H₂SO₄) de una concentración volumen-volumen del 78 % o ácido nítrico (HNO₃) que contenga 112 mL de ácido por cada 200 mL de solución.",
+	"pregunta": "Si en la extracción del oro se requiere usar el ácido de mayor concentración, ¿cuál ácido debería emplearse?",
+	"respuestas": [
+		"HNO₃, porque como su volumen es mayor que el de la solución de H₂SO₄ tiene una mayor concentración.",
+		"H₂SO₄, porque la concentración volumen-volumen del HNO₃ es del 56 %.",
+		"HNO₃, porque su concentración volumen-volumen es del 112 %.",
+		"H₂SO₄, porque como su volumen es menor que el de la solución de HNO₃ se encuentra más concentrado."
+	],
+	"respuesta-correcta": 1
+}

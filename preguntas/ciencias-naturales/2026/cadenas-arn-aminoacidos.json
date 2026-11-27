@@ -1,0 +1,14 @@
+{
+	"id": "cadenas-arn-aminoacidos",
+	"contexto": [
+		"A partir de las cadenas de ARN mensajero se forman las proteínas. En este proceso, por cada tres nucleótidos consecutivos de ARN mensajero se codifica un aminoácido. A continuación, se muestra una secuencia de ARN mensajero.",
+		"AUGGCAAGAAACGACCACAUCUAGGUAUGC"
+	],
+	"pregunta": "Los nucleótidos AUG codifican únicamente para indicar el inicio de la formación de la proteína y los nucleótidos UAG codifican únicamente para indicar su terminación. Con base en esta información, ¿cuántos aminoácidos conformarán la proteína?",
+	"respuestas": [
+		"8",
+		"18",
+		"6",
+		"10"
+	]
+}

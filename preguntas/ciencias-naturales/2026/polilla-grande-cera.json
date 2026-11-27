@@ -1,0 +1,12 @@
+{
+	"id": "polilla-grande-cera",
+	"contexto": "La polilla grande de la cera es un patógeno que mata las larvas de las abejas y causa grandes pérdidas económicas a los apicultores de todo el mundo, por la gran cantidad de panales que destruye.",
+	"pregunta": "Según la información anterior, ¿cuál de las siguientes preguntas está relacionada con la problemática descrita y puede resolverse mediante una investigación en el campo de las Ciencias Naturales?",
+	"respuestas": [
+		"¿En qué etapa del ciclo biológico la polilla afecta los panales de las abejas?",
+		"¿Cómo se afecta la economía de los apicultores por causa de la polilla?",
+		"¿Cuáles son las características morfológicas de las abejas usadas en la apicultura?",
+		"¿Cuánto invierten al año los apicultores para el control de la polilla en la región?"
+	],
+	"respuesta-correcta": 0
+}
